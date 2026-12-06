@@ -1,0 +1,15 @@
+unit = input("Is this tempreture is celcius or fahrenheit(c/f):")
+temp = float(input("Enter the tempreture:"))
+
+if unit == "c":
+    temp = round((9*temp)/5+32,1)
+    print(f"The temp in fahrenheit is:{temp}°c")
+    
+elif unit =="f":
+     temp = round((temp-32)*5/9,1)
+     print(f"The temp in celcius is:{temp}°f")
+    
+    
+else:
+    prinf(f"{unit} is an invalid unit of measurement")
+    
